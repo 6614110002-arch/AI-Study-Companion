@@ -1,0 +1,79 @@
+name: ai_study_companion
+description: "AI-powered study note companion with ML Kit and LLM summarization."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── State Management ──────────────────────────
+  flutter_bloc: ^8.1.6
+  bloc: ^8.1.4
+
+  # ── Navigation ────────────────────────────────
+  auto_route: ^9.2.2
+
+  # ── Dependency Injection ──────────────────────
+  get_it: ^8.0.2
+
+  # ── Functional Programming ────────────────────
+  dartz: ^0.10.1
+
+  # ── Networking ────────────────────────────────
+  dio: ^5.7.0
+
+  # ── JSON Serialization ────────────────────────
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # ── Local Database ────────────────────────────
+  sqflite: ^2.3.3
+  path: ^1.9.0
+
+  # ── Key-Value Storage ─────────────────────────
+  shared_preferences: ^2.3.3
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # ── ML Kit ────────────────────────────────────
+  google_mlkit_text_recognition: ^0.13.1
+
+  # ── Image Picker ──────────────────────────────
+  image_picker: ^1.1.2
+
+  # ── Environment Variables ─────────────────────
+  flutter_dotenv: ^5.2.1
+
+  # ── UI Helpers ────────────────────────────────
+  cupertino_icons: ^1.0.8
+  intl: ^0.19.0
+
+  equatable: ^2.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  integration_test:
+    sdk: flutter
+
+  # ── Code Generation ───────────────────────────
+  build_runner: ^2.4.13
+  auto_route_generator: ^9.3.1
+  freezed: ^2.5.7
+  json_serializable: ^6.8.0
+  sqflite_common_ffi: ^2.3.4+4
+
+  # ── Testing & Mocking ─────────────────────────
+  mocktail: ^1.0.4
+  bloc_test: ^9.1.7
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
